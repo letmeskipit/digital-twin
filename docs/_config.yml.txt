@@ -1,0 +1,4 @@
+title: Geo-Digital Twin Thesis
+description: Indoor–outdoor digital twin with subsurface geology, groundwater scenarios, and drainage planning
+theme: jekyll-theme-minimal
+markdown: kramdown

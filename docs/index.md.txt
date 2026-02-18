@@ -1,0 +1,13 @@
+# Geo-Digital Twin of a Historic House
+
+Master’s thesis project: indoor–outdoor digital twin using photogrammetry and LiDAR, integrated with geology, groundwater scenarios, and a planned drainage system.
+
+## Stack
+Agisoft Metashape, ArcGIS Pro, Blender, Unreal Engine.
+
+## Contents
+- Workflow
+- Methods
+- Data and formats
+- Groundwater and drainage scenarios
+- Results and demo
